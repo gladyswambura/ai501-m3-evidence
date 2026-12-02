@@ -1,0 +1,6 @@
+__pycache__/
+*.log
+*.journal
+data/
+.coverage
+.pytest_cache/

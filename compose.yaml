@@ -1,0 +1,7 @@
+services:
+  evidence:
+    build: .
+    volumes:
+      - trip-data:/app/data
+volumes:
+  trip-data:
